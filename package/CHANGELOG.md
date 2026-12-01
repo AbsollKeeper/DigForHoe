@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.1.1
+
+- New icon. / Ícone novo.
+- Author is now Absoll, and the GitHub links moved to github.com/AbsollKeeper (the old ones still redirect). / O autor agora é Absoll, e os links do GitHub foram para github.com/AbsollKeeper (os antigos ainda redirecionam).
+- No changes in the game. / Nada muda no jogo.
+
 ## 1.1.0
 - Level ground that really levels: every stroke keeps one height, that of the level ground right beside it, else of your last stroke nearby, else of your feet. Hold Shift to start a new flat at your feet. The preview shows at that height with a label ("Level +0.4 m"), and a stroke that would raise or dig more than 2 m is refused. / Nivelar que nivela de verdade: todo golpe mantém uma altura só, a do chão já nivelado ao lado, senão a do seu último golpe por perto, senão a dos seus pés. Segure Shift para começar um plano novo na altura dos seus pés. A prévia aparece nessa altura com uma etiqueta ("Level +0.4 m"), e um golpe que subiria ou cavaria mais de 2 m é recusado.
 - New settings: SmartLevel (on; off = the game's own levelling) and MaxChange (2 m). / Novas opções: SmartLevel (ligado; desligado = o nivelamento do jogo) e MaxChange (2 m).

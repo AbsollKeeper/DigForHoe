@@ -12,7 +12,7 @@ namespace DigForHoe
     {
         public const string GUID = "felih.DigForHoe";
         public const string NAME = "DigForHoe";
-        public const string VERSION = "1.1.0";
+        public const string VERSION = "1.1.1";
 
         internal static ManualLogSource Log;
         internal static ConfigEntry<bool> DetailedLog, SmartLevel;
